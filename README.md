@@ -15,9 +15,9 @@
   <a href="#개발-문서">개발 문서</a>
 </p>
 
-![ATLAS 실험실에서 예시전자의 일봉과 거래량을 보며 진입 조건과 익절·손절 기준을 설정하는 화면](docs/readme/strategy-lab.png)
+![ATLAS 실험실의 삼성전자 일봉 차트와 거래량, 매매 조건 및 지표 설정 화면](docs/readme/strategy-lab.png)
 
-<p align="center"><sub>실험실 · 예시 종목과 샘플 일봉을 사용한 화면</sub></p>
+<p align="center"><sub>실험실 · 삼성전자(005930) 일봉 차트와 매매 조건 설정</sub></p>
 
 ## 사용 예시
 
@@ -150,14 +150,3 @@ npm run build             # 프런트엔드 빌드
 - **전략과 데이터** · [지표 계산 방식](deploy/INDICATOR_CALCULATIONS.md) · [백테스트 가정](src/utils/backtestPresentation.js) · [일봉 품질 관리](deploy/LAB_QUALITY_SETUP.md)
 - **AI와 알림** · [에이전트 구성](shared/agentArchitecture.json) · [도구 목록](shared/agentToolCatalog.json) · [AI 품질 평가](docs/AI_EVALUATION.md)
 - **주문과 시뮬레이션** · [미체결 주문](deploy/OPEN_ORDERS.md) · [브라우저 모의매매](deploy/BROWSER_TRADING.md)
-
-<details>
-<summary><strong>작업 및 배포 기준</strong></summary>
-
-- 개발·커밋·푸시 기준은 `main`입니다. 기존 Windows 작업 디렉터리는 `D:\AT`입니다.
-- 미완료 실험실 일봉 전환(`118aa19`, `ac85f2a`)은 역적용했고, 선별 배포 브랜치의 대시보드 변경(`9bccfca`)은 `main`에 통합했습니다. 과거 커밋 기록은 보존합니다.
-- `codex/dashboard-orders-only`와 해당 worktree, 기존의 ‘main을 배포하지 말라’는 선별 배포 문서는 과거 기록입니다. 현재 기준은 [main 복구 및 배포 지침](deploy/MAIN_RESTORE_HERMES.md)입니다.
-- 실험실은 전환 전 코드와 기존 21시·03시(KST) 수집 방식을 유지합니다. 운영 DB의 과거 품질 문제는 코드 복구와 별도로 확인해야 합니다.
-- `main` 푸시 후 Vercel의 Production 자동 배포 결과를 확인합니다. VPS 코드 적용은 서버 변경 여부에 따라 별도로 진행합니다.
-
-</details>
