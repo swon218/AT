@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title">
+  <title id="title">ATLAS Trading System</title>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".4">
+      <stop stop-color="#081222"/>
+      <stop offset=".65" stop-color="#0e2040"/>
+      <stop offset="1" stop-color="#111b38"/>
+    </linearGradient>
+    <linearGradient id="brand" x2=".85" y2="1">
+      <stop stop-color="#308aff"/>
+      <stop offset="1" stop-color="#7954ff"/>
+    </linearGradient>
+    <linearGradient id="line">
+      <stop stop-color="#477eff" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#8783ff"/>
+      <stop offset=".85" stop-color="#53deff"/>
+      <stop offset="1" stop-color="#90f6fe"/>
+    </linearGradient>
+    <linearGradient id="area" x2="0" y2="1">
+      <stop stop-color="#25d1ff" stop-opacity=".3"/>
+      <stop offset=".65" stop-color="#4c68ff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#405aff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop offset=".36" stop-color="white" stop-opacity="0"/>
+      <stop offset=".62" stop-color="white"/>
+    </linearGradient>
+    <mask id="right"><rect width="1200" height="240" fill="url(#fade)"/></mask>
+    <pattern id="grid" width="60" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 40V0H60" stroke="#8fb7ff" stroke-opacity=".22" fill="none"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="240" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="240" fill="url(#night)"/>
+    <g mask="url(#right)">
+      <rect width="1200" height="240" fill="url(#grid)"/>
+      <path d="M430 180 492 160 520 173 558 141 587 154 605 148 644 173 666 151 685 157 728 117 751 126 801 74 829 95 850 88 889 129 911 113 934 122 975 82 998 90 1021 62 1042 76 1080 40V240H430Z" fill="url(#area)"/>
+      <path d="M450 198C544 190 530 165 628 188S766 92 840 130 948 157 1014 113 1120 117 1210 78" fill="none" stroke="#947aff" stroke-width="2" opacity=".7"/>
+      <path d="M510 223v-17m15 17v-26m15 26v-17m15 17v-30m15 30v-19m15 19v-12m15 12v-18m15 18v-13m15 13v-22m15 22v-17m15 17v-10m15 10v-16m15 16v-21m15 21v-33m15 33v-45m15 45v-21m15 21v-23m15 23v-38m15 38v-45m15 45v-58m15 58v-29m15 29v-40m15 40v-15m15 15v-22m15 22v-34m15 34v-27m15 27v-19m15 19v-13m15 13v-24m15 24v-16m15 16v-27m15 27v-40m15 40v-35m15 35v-27m15 27v-51m15 51v-24m15 24v-32m15 32v-57m15 57v-67" stroke="#668cff" stroke-width="7" opacity=".32"/>
+      <path d="M430 180 492 160 520 173 558 141 587 154 605 148 644 173 666 151 685 157 728 117 751 126 801 74 829 95 850 88 889 129 911 113 934 122 975 82 998 90 1021 62 1042 76 1080 40" fill="none" stroke="url(#line)" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M1080 0V240M786 40H1200" stroke="#72edff" stroke-dasharray="4 6" opacity=".48"/>
+      <circle cx="1080" cy="40" r="21" fill="#60edff" opacity=".1"/>
+      <circle cx="1080" cy="40" r="12" fill="#60edff" opacity=".22"/>
+      <circle cx="1080" cy="40" r="6" fill="#b2ffff"/>
+    </g>
+    <g transform="translate(74 68)">
+      <rect width="104" height="104" rx="30" fill="url(#brand)"/>
+      <path d="M21 53H36L44 23 60 81 68 53H83" stroke="white" fill="none" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="205" y="134" font-weight="700" font-size="86" letter-spacing="9" fill="#f3f7ff">ATLAS</text>
+      <text x="211" y="170" font-size="19" letter-spacing="6.8" fill="#a5bde6">TRADING SYSTEM</text>
+    </g>
+  </g>
+</svg>
